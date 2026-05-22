@@ -1,0 +1,34 @@
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+.gradle/
+build/
+.idea/
+*.iml
+.vscode/
+.claude/
+# Minecraft
+run/
+logs/
+
+# Gradle
+recorder-mod/.gradle/
+recorder-mod/build/
+
+# Python
+*.egg-info/
+dist/
+venv/
+.env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Recordings output
+recordings/
+
+# External repos and reference materials
+Video-Pre-Training/
+Paper.pdf
